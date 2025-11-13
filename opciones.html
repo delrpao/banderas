@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juego de Banderas - Opciones Múltiples</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+#volverMenu {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    padding: 10px 15px;
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+h1 {
+    margin-top: 50px;
+    font-size: 24px;
+}
+
+#bandera {
+    width: 250px;
+    height: auto;
+    margin: 20px 0;
+    border: 2px solid #fff;
+    border-radius: 10px;
+}
+
+.opcion {
+    display: block;
+    margin: 10px auto;
+    padding: 15px 20px;
+    width: 80%;
+    max-width: 300px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #16a085;
+    color: #fff;
+    transition: 0.2s;
+}
+
+.opcion:active {
+    transform: translateY(2px);
+}
+
+#puntaje, #nivel, #tiempo {
+    margin-top: 15px;
+    font-size: 18px;
+}
+</style>
+</head>
+<body>
+<button id="volverMenu" onclick="location.href='index.html'">⬅ Volver al menú</button>
+<h1>Selecciona el país correcto</h1>
+<img id="bandera" src="" alt="Bandera">
+<div id="opcionesContainer"></div>
+<div id="nivel">Nivel: 1</div>
+<div id="puntaje">Puntuación: 0 | Record: 0</div>
+<div id="tiempo">Tiempo: 10</div>
+
+<script src="opciones.js"></script>
+</body>
+</html>

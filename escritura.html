@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego de Banderas – Escritura</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: Arial, sans-serif; text-align:center; margin:0; padding:0; }
+    header { position: relative; padding: 15px; background:#1b1b1b; color:#fff; font-size:20px; }
+    #menuBtn { position: absolute; left: 15px; top:15px; padding:8px 12px; font-size:16px; background:#e74c3c; border:none; border-radius:5px; color:#fff; cursor:pointer; }
+    main { padding:20px; }
+    .bandera { max-width:90%; height:auto; margin:20px 0; border-radius:10px; }
+    #respuesta { font-size:1.5rem; padding:10px; width:80%; max-width:400px; }
+    #submitBtn, #nextBtn { padding:10px 20px; font-size:1.2rem; margin:5px; cursor:pointer; border-radius:8px; border:none; color:#fff; background:#3498db; }
+    #nextBtn { background:#2ecc71; }
+    .info p { font-size:1.2rem; margin:5px; }
+    #feedback { font-size:1.3rem; margin:10px; height:30px; }
+  </style>
+</head>
+<body>
+    <button id="menuBtn">Volver al Menú</button>
+  <header>
+    🌍 Adivina la Bandera (Escritura)
+  </header>
+
+  <main>
+    <div class="info">
+      <p><strong>Nivel:</strong> <span id="nivel">1</span>/4</p>
+      <p><strong>Puntuación:</strong> <span id="score">0</span></p>
+      <p><strong>Récord:</strong> <span id="record">0</span></p>
+      <p><strong>Tiempo:</strong> <span id="timer">10</span>s</p>
+    </div>
+
+    <img id="flag" src="" alt="Bandera" class="bandera">
+
+    <input type="text" id="respuesta" placeholder="Escribe el país...">
+    <button id="submitBtn">Comprobar</button>
+    <p id="feedback"></p>
+
+    <button id="nextBtn">Siguiente</button>
+  </main>
+
+  <script src="escritura.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juego Dos Jugadores - Banderas</title>
+<link rel="stylesheet" href="dos.css">
+<style>
+  body { font-family: Arial, sans-serif; text-align: center; background: #f0f0f0; }
+  #menu { margin: 10px; text-align: left; }
+  #info { margin: 10px; font-size: 16px; }
+  #bandera { width: 200px; height: auto; margin: 20px; border: 2px solid #333; }
+  .jugador { display: inline-block; width: 45%; vertical-align: top; margin: 10px; }
+  .opciones button { display: block; width: 80%; margin: 5px auto; padding: 10px; font-size: 16px; }
+  .correcta { background-color: #4CAF50 !important; color: white; }
+  .incorrecta { background-color: #f44336 !important; color: white; }
+  .vidas { font-size: 20px; color: red; }
+</style>
+</head>
+<body>
+
+<div id="menu">
+  <button onclick="window.location.href='index.html'">⬅ Volver al menú</button>
+</div>
+
+<div id="info">Nivel: 1 | Jugador1: 0 | Jugador2: 0 | Tiempo: 10</div>
+
+<img id="bandera" src="" alt="Bandera">
+
+<div class="jugador" id="jugador1">
+  <h3>Jugador 1 <span id="vidas1" class="vidas">❤❤❤</span></h3>
+  <div id="opciones1" class="opciones"></div>
+  <div>Puntos: <span id="puntos1">0</span></div>
+</div>
+
+<div class="jugador" id="jugador2">
+  <h3>Jugador 2 <span id="vidas2" class="vidas">❤❤❤</span></h3>
+  <div id="opciones2" class="opciones"></div>
+  <div>Puntos: <span id="puntos2">0</span></div>
+</div>
+
+<script src="dos.js"></script>
+</body>
+</html>

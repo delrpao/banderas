@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aprender Banderas</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    background: #121212;
+    color: #fff;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+  }
+  #pregunta {
+    font-size: 22px;
+    margin: 10px 0;
+  }
+  #bandera {
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 2px solid #fff;
+    border-radius: 10px;
+  }
+  .opcion {
+    display: block;
+    margin: 10px auto;
+    padding: 12px 20px;
+    width: 220px;
+    font-size: 18px;
+    border-radius: 8px;
+    background: #3498db;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  .opcion.correcta { background: #27ae60; }
+  .opcion.incorrecta { background: #c0392b; }
+  #info {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎌 Aprender Banderas</h1>
+  <button onclick="window.location.href='index.html'">⬅ Volver al menú</button>
+</header>
+
+<div id="info">
+  Nivel: 1 | Puntos: 0 | Récord: 0 | Tiempo: 5
+</div>
+
+<div id="pregunta"></div>
+<img id="bandera" src="" alt="Bandera">
+<div id="opciones"></div>
+
+<script src="aprender.js"></script>
+</body>
+</html>

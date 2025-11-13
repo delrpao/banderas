@@ -1,0 +1,101 @@
+/* === CSS COMPLETAMENTE HORRIBLE PERO ESTABLE === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Comic Sans MS", "Papyrus", cursive, sans-serif;
+  background: repeating-linear-gradient(60deg, lime, yellow 20px, cyan 50px, pink 80px);
+  color: hotpink;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+h1 {
+  margin: 50px 0;
+  font-size: 60px;
+  color: red;
+  text-shadow: 3px 3px 0 blue, -3px -3px 0 yellow, 5px 5px 10px green;
+  transform: rotate(-15deg);
+  letter-spacing: 10px;
+  background: linear-gradient(90deg, orange, magenta);
+  padding: 20px;
+}
+
+button {
+  padding: 25px 50px;
+  font-size: 22px;
+  border: 8px dotted purple;
+  border-radius: 0;
+  cursor: pointer;
+  background: orange;
+  color: lime;
+  margin: 15px;
+  box-shadow: 15px 15px 0 pink, -10px -10px 0 cyan;
+  /* quitada la animación wiggle */
+}
+
+button:hover {
+  background: magenta;
+  color: cyan;
+  transform: rotate(15deg) scale(1.4);
+}
+
+#info {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-bottom: 50px;
+  font-size: 28px;
+  color: yellow;
+  text-shadow: 2px 2px red, -2px -2px green;
+  transform: skewX(20deg);
+}
+
+#nivel, #puntaje, #tiempo {
+  font-weight: bold;
+  font-size: 24px;
+  transform: rotate(5deg);
+  background: lime;
+  padding: 5px 10px;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 pink;
+}
+
+#opcionesContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  transform: skewY(-10deg);
+}
+
+.opcion {
+  width: 140px;
+  padding: 12px;
+  font-size: 16px;
+  background: pink;
+  color: purple;
+  border-radius: 20px;
+  cursor: pointer;
+  border: 3px dashed green;
+  box-shadow: 5px 5px 0 yellow;
+  transform: rotate(-5deg);
+  /* sin animación */
+}
+
+.opcion:hover {
+  background: cyan;
+  color: red;
+  transform: rotate(10deg) scale(1.2);
+}
+
+#bandera {
+  width: 300px;
+  height: 180px;
+  margin: 20px;
+  border: 5px solid lime;
+  object-fit: cover;
+  transform: rotate(-3deg) scale(1.1);
+  box-shadow: 10px 10px 0 red, -10px -10px 0 blue;
+}

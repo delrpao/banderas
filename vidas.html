@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juego Vidas - Banderas</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body { font-family: Arial, sans-serif; display: flex; flex-direction: column; align-items: center; background:#121212; color:#fff; }
+  header { width:100%; text-align:left; padding:10px; position:relative; }
+  #volverMenu { position:absolute; left:10px; top:10px; padding:8px 12px; background:#e74c3c; color:#fff; border:none; border-radius:8px; cursor:pointer; }
+  main { display:flex; flex-direction:column; align-items:center; margin-top:40px; }
+  .bandera-img { width:200px; height:120px; object-fit:cover; margin-bottom:20px; border-radius:12px; border:2px solid #fff; }
+  .opciones { display:flex; flex-direction:column; gap:10px; margin-bottom:20px; width:220px; }
+  .opciones button { padding:12px; font-size:16px; border-radius:10px; border:none; cursor:pointer; transition:0.2s; }
+  .opciones button.correct { background:#27ae60; color:#fff; }
+  .opciones button.wrong { background:#c0392b; color:#fff; }
+  #info { margin-bottom:20px; font-size:18px; }
+</style>
+</head>
+<body>
+<header>
+    <button id="volverMenu" onclick="location.href='index.html'">⏪ Volver</button>
+    <h1>Juego Vidas - Banderas</h1>
+</header>
+<main>
+    <img id="bandera" class="bandera-img" src="" alt="Bandera">
+    <div class="opciones" id="opciones"></div>
+<div id="info">Nivel: 1 | <span id="vidasCorazones"></span> | Tiempo: 7s | Puntuación: 0 | Récord: 0</div>
+</main>
+<script src="vidas.js"></script>
+</body>
+</html>
