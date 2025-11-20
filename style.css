@@ -1,10 +1,10 @@
-/* === CSS COMPLETAMENTE HORRIBLE PERO ESTABLE === */
+/* === CSS LIMPIO Y MODERNO === */
 body {
   margin: 0;
   padding: 0;
-  font-family: "Comic Sans MS", "Papyrus", cursive, sans-serif;
-  background: repeating-linear-gradient(60deg, lime, yellow 20px, cyan 50px, pink 80px);
-  color: hotpink;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #f0f4f8, #d9e2ec);
+  color: #333;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -13,89 +13,89 @@ body {
 
 h1 {
   margin: 50px 0;
-  font-size: 60px;
-  color: red;
-  text-shadow: 3px 3px 0 blue, -3px -3px 0 yellow, 5px 5px 10px green;
-  transform: rotate(-15deg);
-  letter-spacing: 10px;
-  background: linear-gradient(90deg, orange, magenta);
-  padding: 20px;
+  font-size: 3.5rem;
+  color: #1f3c88;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+  letter-spacing: 4px;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding: 10px 20px;
+  border-radius: 10px;
 }
 
 button {
-  padding: 25px 50px;
-  font-size: 22px;
-  border: 8px dotted purple;
-  border-radius: 0;
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 12px;
   cursor: pointer;
-  background: orange;
-  color: lime;
-  margin: 15px;
-  box-shadow: 15px 15px 0 pink, -10px -10px 0 cyan;
-  /* quitada la animación wiggle */
+  background: #4facfe;
+  color: #fff;
+  margin: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
 }
 
 button:hover {
-  background: magenta;
-  color: cyan;
-  transform: rotate(15deg) scale(1.4);
+  background: #00f2fe;
+  transform: scale(1.05);
 }
 
 #info {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 20px;
   margin-bottom: 50px;
-  font-size: 28px;
-  color: yellow;
-  text-shadow: 2px 2px red, -2px -2px green;
-  transform: skewX(20deg);
+  font-size: 1.25rem;
+  color: #1f3c88;
 }
 
 #nivel, #puntaje, #tiempo {
-  font-weight: bold;
-  font-size: 24px;
-  transform: rotate(5deg);
-  background: lime;
-  padding: 5px 10px;
-  border-radius: 10px;
-  box-shadow: 3px 3px 0 pink;
+  font-weight: 600;
+  font-size: 1.1rem;
+  background: #f0f4f8;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
 }
 
 #opcionesContainer {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 10px;
-  transform: skewY(-10deg);
+  gap: 15px;
 }
 
 .opcion {
   width: 140px;
   padding: 12px;
-  font-size: 16px;
-  background: pink;
-  color: purple;
-  border-radius: 20px;
+  font-size: 1rem;
+  background: #fff;
+  color: #1f3c88;
+  border-radius: 12px;
   cursor: pointer;
-  border: 3px dashed green;
-  box-shadow: 5px 5px 0 yellow;
-  transform: rotate(-5deg);
-  /* sin animación */
+  border: 2px solid #4facfe;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
 }
 
 .opcion:hover {
-  background: cyan;
-  color: red;
-  transform: rotate(10deg) scale(1.2);
+  background: #4facfe;
+  color: #fff;
+  transform: scale(1.1);
 }
 
 #bandera {
   width: 300px;
   height: 180px;
   margin: 20px;
-  border: 5px solid lime;
+  border-radius: 12px;
   object-fit: cover;
-  transform: rotate(-3deg) scale(1.1);
-  box-shadow: 10px 10px 0 red, -10px -10px 0 blue;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+#bandera:hover {
+  transform: scale(1.05);
 }
